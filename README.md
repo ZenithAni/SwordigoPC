@@ -1,4 +1,4 @@
-The Developer Of this Project is----> 
+The Developer Of this Project is 
 https://github.com/TheAevoraLabs/SwordigoDesktop
 
 Windows Port-
