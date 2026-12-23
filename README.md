@@ -25,7 +25,10 @@ Cleaned, extracted, and pre-configured assets for the **Swordigo Windows Portabl
 3. Launch the game using **`swordfare.bat`** (or `swordfare.exe`).
    > 💡 **Tip:** Always use `swordfare.bat` if you want your save files stored inside the `data/` folder in the game directory instead of `%APPDATA%`.
 
----
+--- Swordigo Pure Native PC Port ReCaver GitHub
+Questions--> it is Open Source = Not it is Private Property Of Touch Foo
+2) Does it run Natively on Any PC= Yes, It is Pure Native PC Port of Swordigo It's not a wrapper
+Github--- https://github.com/TheAevoraLabs/ReCaver-SDK
 
 ## 📂 Folder Structure Overview
 
