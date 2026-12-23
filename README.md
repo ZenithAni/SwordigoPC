@@ -29,7 +29,6 @@ This project is a **pure native Windows runner** — the game runs directly on y
 - ⚡ **Direct APK mode** — if the engine supports `--apk`, the game runs straight from your APK without extraction.
 - 🧳 **Portable** — everything lives in one folder. Run it from any drive, any folder, even a USB stick.
 - 🧹 **Clean** — no game files, no ads, no bundled downloads, no background processes.
-- 🗣️ **100% English** — clear `[OK]` / `[X]` messages at every step, nothing runs silently.
 - 🔍 **Move-proof** — move the folder anywhere; the runner finds everything again by itself.
 
 ---
