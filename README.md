@@ -140,7 +140,7 @@ Every single step prints a clear `[OK]` or `[X]` line. Nothing runs behind your 
 
 - **Touch Foo** — original creators of *Swordigo*. This is a fan-made runner project, **not affiliated with or endorsed by Touch Foo**.
 - **Aevora Labs / Quantum Creeper** — the ReCaver engine → https://github.com/TheAevoraLabs/ReCaver-SDK
-- **VEGITO-Texel** — port, runner & this release
+- **ZenithAni** — port, runner & this release
 - **Mr Sinups** — thanks & support
 - **Reallinusweiss** — thanks & support
 - **Arena AI** (agent on Arena.ai) — runner script & documentation
